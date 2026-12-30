@@ -57,3 +57,5 @@ Para publicar: sustituye en el repositorio los archivos por los de esta carpeta 
 - Estética: cabecera limpia, tarjetas con foto grande, color por día, iconos propios, botones redondos, crema y oro.
 - Sin conexión mejorado: el mapa visto se guarda para consultarlo después.
 - Horarios provisionales 2027 basados en 2026; recorridos calle a calle y bandas 2027, cuando se publiquen.
+
+
